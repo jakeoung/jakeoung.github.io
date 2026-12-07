@@ -19,7 +19,9 @@ From a second terminal, check `curl -fsS http://127.0.0.1:3000/` and inspect the
 
 The Home, Director, Members, Publications, Research, and Lecture & notes pages were migrated from https://sites.google.com/view/jakeoung. English and Korean text, citations, code links, and lecture slide links are retained. Small display artifacts and empty layout blocks were removed. External links remain external; access to their content may require the original provider's permissions.
 
-Google Sites image endpoints returned HTTP 403 during migration. Original portraits and research figures are therefore not bundled. The site uses a CSS illustration rather than broken or externally hosted image elements. Add verified local image files to `assets/` when the originals are available. The original site remains linked from every page.
+The layout follows the original Google Sites structure: white background, compact sections, an unboxed publication list, and the original method/domain highlight colors.
+
+Original portraits and research figures are not yet bundled. Fresh Google Sites image URLs redirect to `lh7-rt.googleusercontent.com`, which is currently blocked by the cloud environment network policy. Older image tokens also returned Google HTTP 403. The additional image hostname has been saved in the environment network draft. After it is allowed, retrieve fresh source pages, download the original assets into `assets/`, and restore them in their original sections. Do not publish expiring Google image URLs as permanent image sources. The original site remains linked from every page.
 
 ## Deployment
 
