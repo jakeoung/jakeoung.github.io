@@ -15,9 +15,9 @@ PAGES = (
     ("index", "home", "Home"),
     ("director", "director", "Director"),
     ("members", "members", "Members"),
-    ("publication", "publications", "Publications"),
+    ("publication", "publications", "Publication"),
     ("research", "research", "Research"),
-    ("lecturenotes", "lectures", "Lecture & notes"),
+    ("lecturenotes", "lectures", "Teaching&learning"),
 )
 
 
@@ -26,6 +26,11 @@ def render_content(source):
     soup = BeautifulSoup(
         markdown.markdown(source, extensions=["extra", "sane_lists"]), "html.parser"
     )
+    for paragraph in list(soup.select("p")):
+        previous = paragraph.find_previous_sibling()
+        if paragraph.get_text() == "{: .section-divider}" and previous and previous.name == "hr":
+            previous["class"] = ["section-divider"]
+            paragraph.decompose()
     headings = soup.select("h1")
     if len(headings) != 1:
         raise ValueError("Each content file must have exactly one # page title.")
@@ -49,6 +54,8 @@ def render_content(source):
     for child in list(soup.contents):
         if getattr(child, "name", None) == "hr":
             groups.append([])
+            if "section-divider" in child.get("class", []):
+                groups[-1].append(child)
         else:
             groups[-1].append(child)
 

@@ -53,6 +53,7 @@ Habib Khan is an AI Researcher and Coordinator in our research network at Gachon
 - Ikram Khan
 
 ---
+{: .section-divider}
 
 ## Former Members
 

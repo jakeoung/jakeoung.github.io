@@ -29,7 +29,7 @@ Seongnam 13120, South Korea
 
 - Ph.D. at Technical University of Denmark in 2021 ([EU Horizon 2020](https://cordis.europa.eu/project/id/765604))
 - M.S. at Chung-Ang University in 2017 ([Image Lab](http://image.cau.ac.kr))
-- B.S. in Computer Science and Math (double major) at Chung-Ang University (Magna cum laude)
+- B.S. in Computer Science and Math (double major) at Chung-Ang University in 2015 (Magna cum laude)
 
 ## Employment
 
@@ -66,10 +66,4 @@ Mind detox [.](https://www.youtube.com/watch?v=W-2CVjPgPoI&list=PLIhfFqh6ftRy0Su
 - 법정
     - 아름다운 마무리는 삶에 대해 감사하게 여기는 것이다. 내가 걸어온 길 말고는 나에게 다른 길이 없었음을 깨닫고 그 길이 나를 성장시켜 주었음을 믿는 것이다. 자신에게 일어난 일과 과정의 의미를 이해하고 나에게 성장의 기회를 준 삶에 대해 감사하는 것이다.
 
-## Playlist
-
 [DBpia playlist](https://www.youtube.com/watch?v=daAAVskjZFY&list=PLKjOz1D8l0S1MuZ1d1Yn2h7LdWFYUGX3G)
-
-Some classical songs. Strauss - [Morgen](https://www.youtube.com/watch?v=vkMJ-K_zats&list=PLcGkkXtask_dwn8wz0kw0xjeDsPVKJBnV&index=8), [Going to sleep](https://www.youtube.com/watch?v=pZz2nKI-K2o&list=PLcGkkXtask_dwn8wz0kw0xjeDsPVKJBnV&index=9), [Sibelius - Andante festivo](https://www.youtube.com/watch?v=7VRw9N9OlPo), [Mozart - Horn concerto no.1](https://www.youtube.com/watch?v=SEtsnSWgcZ8), [Jenkins - Palladio](https://www.youtube.com/watch?v=FKgpeVl7yXk) [(reimagined)](https://www.youtube.com/watch?v=kmHOKiHZscg), Beethoven - [Spring sonata](https://www.youtube.com/watch?v=wSPbSZM1rUE), Chopin - [ballad no. 4](https://youtu.be/qb0Ebqe9JJo?feature=shared&t=1652)
-
-Newage. [Y. Ryo](https://www.youtube.com/watch?v=Eeo8pvDHL4I) - [plum blossom](https://www.youtube.com/watch?v=NtCzyQT_rmg), Hans Zimmer - [Why do we fall?](https://www.youtube.com/watch?v=r2fIEupfQJM), Dongjun Lee - [Epilogue](https://www.youtube.com/watch?v=QqnsyfmduAY) (Korean war movie ost), [Daydream](https://www.youtube.com/watch?v=oe0djHPlXLw&list=PLAA2BF034755B23C3&index=9), [KwangMin Kim](https://www.youtube.com/watch?v=jPJA2n_xlRo), [YeKyung Jung](https://www.youtube.com/watch?v=oBOxyXh_C7Q),

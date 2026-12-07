@@ -1,4 +1,4 @@
-# Publications
+# Publication
 
 <span class="method">Dark red: methods, approaches or datasets</span> · <span class="domain">Blue: problems or domain</span>
 

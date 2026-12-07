@@ -9,9 +9,9 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 .skip-link{position:absolute;left:12px;top:8px;padding:8px 12px;background:#fff;border:2px solid var(--link);transform:translateY(-160%);z-index:10}
 .skip-link:focus{transform:translateY(0)}
 .site-header{border-bottom:1px solid var(--line)}
-.header-inner{display:flex;flex-direction:column;align-items:center;gap:6px;padding-block:12px}
-.wordmark{font-size:19px;font-weight:500;color:var(--ink);text-decoration:none;line-height:1.25;text-align:center}
-nav{display:flex;gap:20px;align-items:center;justify-content:center;flex-wrap:wrap}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:12px}
+.wordmark{font-size:19px;font-weight:500;color:var(--ink);text-decoration:none;line-height:1.25;text-align:left;flex-shrink:0}
+nav{display:flex;gap:16px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
 nav a{font-size:13px;white-space:nowrap;color:#3c4043;text-decoration:none;padding:5px 0}
 nav a[aria-current=page]{color:var(--link);box-shadow:0 2px var(--link)}
 .page-heading{padding:22px 0 14px;background-position:center;background-size:cover}
@@ -60,3 +60,6 @@ ul ul,ol ul{margin:4px 0}
 @media(max-width:1050px){.page-heading{padding-top:20px}}
 @media(max-width:620px){body{font-size:14px}.wrap{width:calc(100% - 28px)}.header-inner{padding-block:12px 8px;gap:8px}.wordmark{font-size:17px}nav{gap:3px 17px}nav a{font-size:12px}.page-heading{padding:18px 0 10px}h1{font-size:25px}.page-index h1{font-size:22px}h2,.page-members h2{font-size:19px}.content-card{padding:8px 0}.page-publication li{font-size:14px;line-height:1.45;margin-bottom:8px}.publication-key{font-size:12px}.with-images,.page-members .with-images,.page-director .with-images{grid-template-columns:1fr;gap:10px}.page-members .with-images .source-images,.page-members .with-images .section-copy{grid-column:auto;grid-row:auto}.page-members .source-images img{max-height:180px;width:auto}.source-images{gap:10px}.with-images .source-images img{max-height:300px}.image-section .source-images{flex-wrap:wrap}.image-section .source-images:has(img:nth-child(2)) img{max-width:100%;flex-basis:100%}.site-footer{flex-direction:column;gap:5px;padding-top:12px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+hr.section-divider{border:0;border-top:1px solid var(--line);margin:16px 0}
+@media(max-width:1000px){.header-inner{flex-direction:column;gap:6px}.wordmark{text-align:center;flex-shrink:1}nav{justify-content:center}}

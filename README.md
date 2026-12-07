@@ -14,9 +14,9 @@
 | Home | [content/home.md](content/home.md) | `index.html` |
 | Director | [content/director.md](content/director.md) | `director.html` |
 | Members | [content/members.md](content/members.md) | `members.html` |
-| Publications | [content/publications.md](content/publications.md) | `publication.html` |
+| Publication | [content/publications.md](content/publications.md) | `publication.html` |
 | Research | [content/research.md](content/research.md) | `research.html` |
-| Lecture & notes | [content/lectures.md](content/lectures.md) | `lecturenotes.html` |
+| Teaching&learning | [content/lectures.md](content/lectures.md) | `lecturenotes.html` |
 
 생성된 `_site/`의 HTML은 직접 수정하지 않습니다. 다음 배포 때 Markdown으로부터 다시 생성됩니다.
 
@@ -43,14 +43,14 @@
 ```
 
 - 파일 첫 줄의 `#`는 페이지 제목입니다. 한 페이지에 하나만 둡니다.
-- `---`는 구역을 나눕니다. 구역 안의 사진은 본문 옆에 자동 배치됩니다. 모바일에서는 세로로 쌓입니다.
+- `---`는 구역을 나눕니다. 구분선을 화면에도 표시하려면 바로 다음 줄에 `{: .section-divider}`를 추가합니다. 구역 안의 사진은 본문 옆에 자동 배치됩니다. 모바일에서는 세로로 쌓입니다.
 - 논문은 [content/publications.md](content/publications.md)의 목록 맨 위에 `- 저자, "논문 제목", 학술지, 연도. [[LINK]](https://doi.org/...)` 형식으로 추가하면 됩니다. 연도별 제목은 사용하지 않습니다.
 - 저자 이름은 기존 표기와 통일합니다: `MinKyu Song`, `Habib Khan`, `M. Talha Usman`, `JaKeoung Koo`. 제목에 직접 링크를 걸지 않고 서지정보 뒤에 `[LINK]`, `[PDF]`, `[CODE]`로 분리합니다.
 - 논문 일부의 `<span class="method">...</span>` / `<span class="domain">...</span>`은 기존 빨강·파랑 강조색입니다. 새 논문에는 일반 Markdown만 써도 됩니다.
 - 사진은 GitHub의 `assets/images/`에 **Add file → Upload files**로 올린 다음, Markdown에서 `../assets/images/파일명`으로 연결합니다. 사진 파일도 저장·배포되어야 표시됩니다.
 - Director의 배너 사진 뒤에 있는 `{.banner}`는 배너 표시 옵션입니다.
 
-내용 파일은 공통 디자인을 사용합니다. 세부 간격·글꼴·최대 너비는 [assets/style.css](assets/style.css)에서 바꿉니다. 현재 본문과 메뉴의 최대 너비는 `--content-width: 1040px`이며, 상단 메뉴는 가운데 정렬됩니다.
+내용 파일은 공통 디자인을 사용합니다. 세부 간격·글꼴·최대 너비는 [assets/style.css](assets/style.css)에서 바꿉니다. 현재 본문과 메뉴의 최대 너비는 `--content-width: 1040px`이며, 넓은 화면에서는 연구실 이름 왼쪽·메뉴 오른쪽을 한 줄로 배치하고, 작은 화면에서는 가운데로 모아 줄바꿈합니다.
 
 ## 로컬 개발
 

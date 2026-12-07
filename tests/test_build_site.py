@@ -9,6 +9,13 @@ from scripts import build_site
 
 
 class MarkdownBuildTests(unittest.TestCase):
+    def test_explicit_divider_is_visible_before_the_next_heading(self):
+        _, html = build_site.render_content("# Members\n\nCurrent\n\n---\n{: .section-divider}\n\n## Former Members")
+        soup = BeautifulSoup(html, "html.parser")
+        self.assertEqual(soup.select_one("h2").find_previous_sibling().name, "hr")
+        self.assertEqual(len(soup.select("hr.section-divider")), 1)
+        self.assertNotIn("{: .section-divider}", soup.get_text())
+
     def test_markdown_rule_inside_code_does_not_split_a_section(self):
         title, html = build_site.render_content("# Notes\n\n```text\n---\n```\n\n---\n\nNext section")
         soup = BeautifulSoup(html, "html.parser")
