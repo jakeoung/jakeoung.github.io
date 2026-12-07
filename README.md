@@ -1,28 +1,77 @@
-# jakeoung.github.io
+# Computational Imaging & Perception Lab
 
-A lightweight personal website for GitHub Pages. Plain HTML and CSS; no dependency installation or build step is required.
+내용은 **Markdown으로 편집**하고, GitHub Actions가 HTML을 만들어 GitHub Pages에 배포합니다.
 
-## Development
+## GitHub에서 내용 수정하기
 
-Use the existing checkout; each cloud task already has an isolated workspace. Do not create a worktree unless explicitly requested.
+1. 아래 표에서 수정할 파일을 엽니다.
+2. 연필 아이콘 **Edit this file**을 누릅니다.
+3. Markdown 내용을 수정하고 **Commit changes**로 `main`에 저장합니다.
+4. **Actions → Deploy website to GitHub Pages**가 성공하면 홈페이지에도 반영됩니다.
+
+| 페이지 | 편집할 파일 | 게시 주소 |
+| --- | --- | --- |
+| Home | [content/home.md](content/home.md) | `index.html` |
+| Director | [content/director.md](content/director.md) | `director.html` |
+| Members | [content/members.md](content/members.md) | `members.html` |
+| Publications | [content/publications.md](content/publications.md) | `publication.html` |
+| Research | [content/research.md](content/research.md) | `research.html` |
+| Lecture & notes | [content/lectures.md](content/lectures.md) | `lecturenotes.html` |
+
+생성된 `_site/`의 HTML은 직접 수정하지 않습니다. 다음 배포 때 Markdown으로부터 다시 생성됩니다.
+
+## Markdown 편집 예시
+
+```markdown
+# 페이지 제목
+
+## 소제목
+
+일반 문단입니다. **굵게** 또는 *기울임*을 쓸 수 있습니다.
+
+- 첫 번째 항목
+- 두 번째 항목
+    - 하위 항목은 공백 네 칸을 들여씁니다.
+
+[링크 이름](https://example.com)
+
+---
+
+## 다음 구역
+
+![사진 설명](../assets/images/example.jpg)
+```
+
+- 파일 첫 줄의 `#`는 페이지 제목입니다. 한 페이지에 하나만 둡니다.
+- `---`는 구역을 나눕니다. 구역 안의 사진은 본문 옆에 자동 배치됩니다. 모바일에서는 세로로 쌓입니다.
+- 논문은 [content/publications.md](content/publications.md)의 목록 맨 위에 `- 저자, "[제목](링크)", 학술지, 연도.` 형식으로 추가하면 됩니다. 연도별 제목은 사용하지 않습니다.
+- 논문 일부의 `<span class="method">...</span>` / `<span class="domain">...</span>`은 기존 빨강·파랑 강조색입니다. 새 논문에는 일반 Markdown만 써도 됩니다.
+- 사진은 GitHub의 `assets/images/`에 **Add file → Upload files**로 올린 다음, Markdown에서 `../assets/images/파일명`으로 연결합니다. 사진 파일도 저장·배포되어야 표시됩니다.
+- Director의 배너 사진 뒤에 있는 `{.banner}`는 배너 표시 옵션입니다.
+
+내용 파일은 공통 디자인을 사용합니다. 세부 간격·글꼴·최대 너비는 [assets/style.css](assets/style.css)에서 바꿉니다. 현재 본문과 메뉴의 최대 너비는 `--content-width: 1040px`이며, 상단 메뉴는 가운데 정렬됩니다.
+
+## 로컬 개발
+
+Python 3.12를 사용합니다. 기존 체크아웃을 그대로 사용하세요. 각 Cloud 작업은 이미 격리되어 있으므로 명시적으로 요청하지 않은 Git worktree는 만들지 않습니다.
 
 ```sh
 cd /workspace/jakeoung.github.io
-python3 -m http.server 3000 --bind 0.0.0.0
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m unittest discover -s tests
+.venv/bin/python scripts/build_site.py
+python3 -m http.server 3000 --bind 0.0.0.0 --directory _site
 ```
 
-From a second terminal, check `curl -fsS http://127.0.0.1:3000/` and inspect the page at desktop and mobile widths. Port 3000 must be free before starting. Do not stop unrelated services.
+Markdown을 수정한 뒤에는 `.venv/bin/python scripts/build_site.py`를 다시 실행하고 브라우저를 새로고침합니다. 포트 3000에 다른 서비스가 있으면 해당 서비스를 중단하지 말고 다른 포트를 사용합니다. `.venv/`와 `_site/`는 Git에 저장하지 않습니다.
 
-## Content
+## 배포
 
-`index.html` contains the homepage; the other root HTML files contain the remaining sections, `assets/style.css` contains the responsive theme, and `assets/favicon.svg` contains the icon. No external fonts, scripts, or tracking are needed.
+저장소 **Settings → Pages → Source**는 **GitHub Actions**로 설정합니다. `main`에 push하면 Python 의존성 설치 → 빌드 테스트 → Markdown 변환 → GitHub Pages 게시가 실행됩니다. HTML에는 별도 런타임·외부 스크립트·외부 폰트가 필요하지 않습니다.
 
-The Home, Director, Members, Publications, Research, and Lecture & notes pages were migrated from https://sites.google.com/view/jakeoung. English and Korean text, citations, code links, and lecture slide links are retained. Small display artifacts and empty layout blocks were removed. External links remain external; access to their content may require the original provider's permissions.
+빌드는 이미지나 내부 링크의 대상 파일이 없으면 실패합니다. 빌드·게시 결과는 Actions에서 확인하세요. 로컬 검증이나 push 성공만으로 실제 배포 성공이 확인되지는 않습니다.
 
-The layout follows the original Google Sites structure: white background, compact sections, an unboxed publication list, and the original method/domain highlight colors.
+## 원본 이미지
 
-Original portraits and research figures are not yet bundled. Fresh Google Sites image URLs redirect to `lh7-rt.googleusercontent.com`, which is currently blocked by the cloud environment network policy. Older image tokens also returned Google HTTP 403. The additional image hostname has been saved in the environment network draft. After it is allowed, retrieve fresh source pages, download the original assets into `assets/`, and restore them in their original sections. Do not publish expiring Google image URLs as permanent image sources. The original site remains linked from every page.
-
-## Deployment
-
-In GitHub repository **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**. Once the site is committed and pushed to `main`, `.github/workflows/pages.yml` deploys only the public HTML and assets. Manual runs are also supported. Deployment requires repository write access and Pages to be enabled. A successful push does not by itself confirm that Pages deployment succeeded; check the Actions run.
+Google Sites에서 가져온 사진·연구 그림 12개를 `assets/images/`에 저장했습니다. Google의 만료되는 이미지 주소에는 의존하지 않습니다. 기존 Google Sites 홈은 이전 안내문으로 교체되어, 홈에 있었던 그림 4개는 옛 주소에서도 HTTP 403이 반환되었습니다. 이 네 그림은 원본 파일이 있어야 복원할 수 있습니다.
