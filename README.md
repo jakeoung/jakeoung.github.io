@@ -16,7 +16,7 @@
 | Members | [content/members.md](content/members.md) | `members.html` |
 | Publication | [content/publications.md](content/publications.md) | `publication.html` |
 | Research | [content/research.md](content/research.md) | `research.html` |
-| Teaching&learning | [content/lectures.md](content/lectures.md) | `lecturenotes.html` |
+| Teaching&Learning | [content/lectures.md](content/lectures.md) | `lecturenotes.html` |
 
 생성된 `_site/`의 HTML은 직접 수정하지 않습니다. 다음 배포 때 Markdown으로부터 다시 생성됩니다.
 
@@ -73,6 +73,12 @@ Markdown을 수정한 뒤에는 `.venv/bin/python scripts/build_site.py`를 다�
 
 빌드는 이미지나 내부 링크의 대상 파일이 없으면 실패합니다. 빌드·게시 결과는 Actions에서 확인하세요. 로컬 검증이나 push 성공만으로 실제 배포 성공이 확인되지는 않습니다.
 
-## 원본 이미지
+## 화면 테마
 
-Google Sites에서 가져온 사진·연구 그림 12개를 `assets/images/`에 저장했습니다. Google의 만료되는 이미지 주소에는 의존하지 않습니다. 기존 Google Sites 홈은 이전 안내문으로 교체되어, 홈에 있었던 그림 4개는 옛 주소에서도 HTTP 403이 반환되었습니다. 이 네 그림은 원본 파일이 있어야 복원할 수 있습니다.
+상단의 작은 달·해 버튼을 누르면 밝은 모드와 어두운 모드가 전환됩니다. 선택은 브라우저에 저장되어 다른 페이지와 재방문에도 유지됩니다. 선택하기 전에는 운영체제 설정을 따릅니다. 밝은 화면은 따뜻한 회색 배경이며, 다크 모드에서도 원본 그림 색상은 유지됩니다.
+
+## 이미지
+
+Google Sites에서 가져온 사진·연구 그림 12개는 `assets/images/`에 보관되어 있습니다. 만료되는 Google 이미지 주소에는 의존하지 않습니다.
+
+Home의 옛 이미지 대신, 사용자가 제공한 참고 구성을 바탕으로 테마에 맞춰 색상이 바뀌는 HTML 흐름도, 재구성한 투명 배경 캐릭터 그림(`home-characters.png`)을 사용합니다. 캐릭터 그림은 이미지 생성 도구로 제작했습니다. 가천대 공식 홈페이지가 이 환경의 요청을 방화벽에서 차단하여, 캐릭터 그림은 공식 사이트에서 내려받은 원본이 아닙니다. 향후 공식 원본이 있으면 Markdown의 이미지 경로를 바꿔 교체할 수 있습니다.

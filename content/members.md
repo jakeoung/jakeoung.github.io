@@ -40,19 +40,6 @@ Habib Khan is an AI Researcher and Coordinator in our research network at Gachon
   (If you are interested in joining master students, contact us.)
 
 ---
-
-## Remote Research Assistants (Working with Lab Coordinator)
-
-- Babar Zeb
-- Niamat Ullah
-- Ahmad Bilal
-- Ali Mohsin
-- Furqan Omer
-- Abbas Khan
-- Ihtisham Ul Haq
-- Ikram Khan
-
----
 {: .section-divider}
 
 ## Former Members

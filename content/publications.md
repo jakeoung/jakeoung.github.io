@@ -5,6 +5,7 @@
 ---
 
 Selected publication
+{: .selected-publication}
 
 ---
 

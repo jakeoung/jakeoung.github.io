@@ -40,4 +40,16 @@ Seongnam 13120, South Korea
 
 ---
 
+<figure class="imaging-flow" role="img" aria-label="Indirect measurement is reconstructed into an image through computational imaging and sensing; image processing and perception then connect the image to a task.">
+  <div class="flow-node">Indirect<br>measurement</div>
+  <div class="flow-step"><strong>Computational<br>imaging</strong><span class="flow-arrow" aria-hidden="true">→</span><small>(sensing)</small></div>
+  <div class="flow-node">Image</div>
+  <div class="flow-step"><strong>Image<br>processing</strong><span class="flow-arrow" aria-hidden="true">→</span><small>(perception)</small></div>
+  <div class="flow-node">Task</div>
+</figure>
+
 계산 기반 이미징(computational imaging) 기술은 간접적인 측정치로부터 컴퓨터 계산을 통해 물체를 복원하는 기술입니다. 이는 매우 작은것, 멀리 있는것, 가려진것, 물체 내부 등 잘 안보이는 것을 볼 수 있게 해줍니다. 본 연구실은 이외에도 영상처리 등의 여러 AI 연구를 진행하고 있습니다.
+
+---
+
+![Three blue loop-shaped characters reading books, exploring a globe, and cheering](../assets/images/home-characters.png){.home-characters}
