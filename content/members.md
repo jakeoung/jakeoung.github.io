@@ -8,7 +8,7 @@
 
 ---
 
-## [habib khan](https://scholar.google.com/citations?user=3wZrDLsAAAAJ&hl=en&authuser=2)
+## [Habib Khan](https://scholar.google.com/citations?user=3wZrDLsAAAAJ&hl=en&authuser=2)
 
 Habib Khan is an AI Researcher and Coordinator in our research network at Gachon University. He actively engages in international collaborative projects within the AI community, fostering innovation and knowledge exchange.  His research interests focus under the umbrella of Machine Learning and Deep Learning with a specific focus on Visual Intelligence in Surveillance, Saliency Detection, Object Detection, Segmentation, AI in Healthcare, Cybersecurity, Underwater robotics, and Energy Analytics (Energy Consumption and Generation Prediction). He holds two MS degrees from Sejong University, Seoul, South Korea, and a BS Degree in Computer Science from Islamia College University, Peshawar. He has contributed many scientific articles to prestigious international journals and conferences, and some of his articles are accepted in the pipeline of the Q1, top ten, A\* venues.
 
@@ -20,7 +20,7 @@ Habib Khan is an AI Researcher and Coordinator in our research network at Gachon
 
 ---
 
-## Kyungmin choi 최경민
+## Kyungmin Choi 최경민
 
 - 한국장학재단 석사우수장학금(이공계)
 
@@ -28,9 +28,9 @@ Habib Khan is an AI Researcher and Coordinator in our research network at Gachon
 
 ---
 
-## minkyu song 송민규
+## MinKyu Song 송민규
 
-![Minkyu Song](../assets/images/minkyu-song.png)
+![MinKyu Song](../assets/images/minkyu-song.png)
 
 ---
 
@@ -58,7 +58,7 @@ Habib Khan is an AI Researcher and Coordinator in our research network at Gachon
 
 ---
 
-## [muhammad talha usman](https://scholar.google.com/citations?user=DERa3cUAAAAJ&hl=en)
+## [Muhammad Talha Usman](https://scholar.google.com/citations?user=DERa3cUAAAAJ&hl=en)
 
 Master's graduate (2026)
 
