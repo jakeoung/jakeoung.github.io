@@ -9,7 +9,7 @@ Our group conducts research in developing algorithms to understand (in)visible t
 
 ## News
 
-- 2026.10. Our paper  “A Bayesian Based Deep Unrolling Algorithm for Single-Photon Lidar Systems” will be featured in the Research Spotlight section of the IEEE Signal Processing Society Newsletter in 2027 and be presented in SPS webinar.
+- 2026.10. Our paper  “A Bayesian Based Deep Unrolling Algorithm for Single-Photon Lidar Systems” will be featured in the Research Spotlight section of the IEEE Signal Processing Society Newsletter in 2027 and be presented in [SPS webinar](https://signalprocessingsociety.org/events/sps-webinar-bayesian-deep-unrolling-generative-3d-reconstruction-single-photon-lidar).
 - 2026.10. Congratulations to Talha, a master’s graduate of our lab, who will begin his PhD at Newcastle University in 2027 wih a Marie Curie scholarship!
 - 2025.10. One paper on single-photon imaging has been published in IEEE Transactions on Computational Imaging.
 - 2024.03. A warm welcome to our founding members!
